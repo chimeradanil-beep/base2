@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Appblock</string>
+    <string name="service_description">Когда открывается приложение из вашего списка блокировки, Appblock возвращает вас на главный экран. Служба не читает содержимое экрана, не собирает данные и не использует интернет. Отключить её можно здесь или в самом приложении.</string>
+</resources>
